@@ -21,6 +21,30 @@
     "label": "Side project \u00b7 v0.7"
   },
   {
+    "name": "Agent Taskboard",
+    "label": "Side project \u00b7 2026",
+    "year": "2026",
+    "summary": "A dashboard for running and watching several Claude Code agents at once, each in its own isolated copy of the code.",
+    "details": "You define a task with a prompt, a repository and the tools the agent may use, then launch up to 5\u201310 agents side by side. Every run gets its own git worktree and branch, so agents never step on each other's files, and the worktree is cleaned up when the run ends. Tool calls, results and errors stream live to the browser over WebSockets, and every run keeps a full log you can review later. It's the kind of harness I build to make coding agents dependable in real work.",
+    "stack": [
+      "Node.js",
+      "Fastify",
+      "WebSockets",
+      "SQLite",
+      "React",
+      "Vite",
+      "Tailwind",
+      "Claude Code CLI",
+      "Git worktrees"
+    ],
+    "links": [
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/msumanth/agent-dashboard"
+      }
+    ]
+  },
+  {
     "name": "House Bot",
     "summary": "A modular home robot that does household chores, with new chores added as downloadable features.",
     "details": "House Bot is a wheeled robot designed to pick up toys, clean floors, monitor the home, and later fold laundry and load the dishwasher. One base accepts swappable hardware modules such as arms, a sensor head and cleaning tools, so owners can upgrade over time. Each chore ships as a signed software package that checks the robot has the hardware it needs before it installs, and a separate safety controller in the base limits what any feature can do. The hardware architecture, chore roadmap, feature package system and patent landscape are written up.",

@@ -8,6 +8,14 @@
   <meta property="og:title" content="{{ title or site.title }}">
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:type" content="{% if layout == 'post.njk' %}article{% else %}website{% endif %}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/headshot.jpg">
+  <meta name="twitter:card" content="summary">
+  {% if site.googleVerification %}<meta name="google-site-verification" content="{{ site.googleVerification }}">{% endif %}
+  {% if page.url == "/" %}<script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"{{ site.name }}","url":"{{ site.url }}/","image":"{{ site.url }}/assets/img/headshot.jpg","jobTitle":"Engineering Leader","description":"{{ site.description }}","email":"mailto:{{ site.email }}","address":{"@type":"PostalAddress","addressLocality":"Frisco","addressRegion":"TX","addressCountry":"US"},"sameAs":["{{ site.linkedin }}","{{ site.github }}"],"knowsAbout":["Agentic AI","Microsoft Azure","Healthcare software","HL7 FHIR","Engineering leadership",".NET"]}
+  </script>{% endif %}
   <meta name="theme-color" content="#fbfaf8">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">

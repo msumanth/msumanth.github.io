@@ -1,0 +1,34 @@
+---
+layout: page.njk
+title: Contact
+lede: Questions, ideas or opportunities are all welcome. I usually reply within a few days.
+permalink: /contact/
+pageScript: /assets/js/contact.js
+description: Send Sumanth Madireddy a message.
+---
+<div class="contact">
+  <form class="form" id="contact-form" action="mailto:{{ site.email }}" method="post" enctype="text/plain" data-email="{{ site.email }}">
+    <div class="field">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" type="text" placeholder="What's this about?" required>
+    </div>
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="8" required></textarea>
+    </div>
+    <button class="button" type="submit">Open in my email app</button>
+    <p class="form__hint" id="form-hint">This opens your own email app with the message filled in. Nothing is sent until you press send there.</p>
+  </form>
+  <aside class="contact__aside">
+    <h2 class="section-label">Or reach me directly</h2>
+    <ul class="plain">
+      <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+      <li><a href="{{ site.github }}">GitHub</a></li>
+    </ul>
+  </aside>
+</div>

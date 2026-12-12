@@ -1,0 +1,18 @@
+---
+layout: page.njk
+title: Writing
+lede: Notes on agentic AI, cloud architecture, healthcare software and leading engineering teams.
+permalink: /blog/
+description: Blog posts by Sumanth Madireddy.
+---
+<ul class="post-list post-list--full">
+  {%- for post in collections.posts %}
+  <li>
+    <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
+    <a href="{{ post.url }}">{{ post.data.title }}</a>
+    {% if post.data.description %}<p>{{ post.data.description }}</p>{% endif %}
+  </li>
+  {%- else %}
+  <li><p>No posts yet. Check back soon.</p></li>
+  {%- endfor %}
+</ul>

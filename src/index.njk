@@ -1,0 +1,72 @@
+---
+layout: base.njk
+description: Sumanth Madireddy is an engineering leader in Frisco, Texas, building healthcare platforms and agentic AI systems.
+---
+<section class="hero wrap">
+  <div class="hero__text">
+    <p class="eyebrow">{{ site.role }}</p>
+    <h1 class="hero__title">I build software that hospitals rely on, and the AI systems that help teams build it.</h1>
+    <p class="hero__lede">I'm Sumanth, a technical team lead in {{ site.location }}. For 15 years I've shipped enterprise software in healthcare, mortgage and finance. Today I lead teams building a cloud radiology platform and the agent tooling around it. This site is where I show what I've built and write down what I'm learning.</p>
+    <p class="actions">
+      <a class="button" href="/projects/">See my projects</a>
+      <a class="link-arrow" href="/about/">More about me</a>
+    </p>
+  </div>
+  <figure class="hero__photo">
+    <img src="/assets/img/headshot.svg" alt="Portrait of Sumanth Madireddy" width="480" height="600">
+  </figure>
+</section>
+
+<section class="wrap band" aria-labelledby="focus">
+  <h2 id="focus" class="section-label">What I work on</h2>
+  <ol class="focus">
+    <li>
+      <h3>Agentic AI that ships</h3>
+      <p>Harnesses, evaluation loops and multi-agent workflows with people in the loop, built for places where mistakes matter.</p>
+    </li>
+    <li>
+      <h3>Healthcare platforms</h3>
+      <p>A Radiology Information System built from scratch, HL7 / FHIR / DICOM integrations, and HIPAA-grade data handling.</p>
+    </li>
+    <li>
+      <h3>Teams and delivery</h3>
+      <p>Leading onshore and offshore engineers, modernizing legacy systems, and automating the path to production on Azure.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="wrap band" aria-labelledby="selected">
+  <div class="band__head">
+    <h2 id="selected" class="section-label">Selected projects</h2>
+    <a class="link-arrow" href="/projects/">All projects</a>
+  </div>
+  <ul class="project-list">
+    {%- for p in projects | visible %}
+    <li class="project-row">
+      <span class="project-row__year">{{ p.year }}</span>
+      <a class="project-row__name" href="/projects/#{{ p.name | slugify }}">{{ p.name }}</a>
+      <span class="project-row__summary">{{ p.summary }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap band" aria-labelledby="latest">
+  <div class="band__head">
+    <h2 id="latest" class="section-label">Recent writing</h2>
+    <a class="link-arrow" href="/blog/">All writing</a>
+  </div>
+  <ul class="post-list">
+    {%- for post in collections.posts | head(3) %}
+    <li>
+      <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
+      <a href="{{ post.url }}">{{ post.data.title }}</a>
+      {% if post.data.description %}<p>{{ post.data.description }}</p>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap closer">
+  <p>Working on something in healthcare or AI, or want to compare notes? <a href="/contact/">Get in touch</a>.</p>
+</section>

@@ -1,0 +1,6 @@
+[
+  { "label": "About", "url": "/about/" },
+  { "label": "Projects", "url": "/projects/" },
+  { "label": "Writing", "url": "/blog/" },
+  { "label": "Contact", "url": "/contact/" }
+]

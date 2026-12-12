@@ -1,0 +1,46 @@
+[
+  {
+    "name": "org-atlas",
+    "summary": "Maps how work actually gets done across an organization into a knowledge graph, then shows what AI can automate, at what cost and at what risk.",
+    "details": "It seeds a graph of roles, tasks and systems from existing records like event logs, org charts and written procedures. Then it asks people short, swipe-style yes-or-no questions to confirm and fill the gaps. Every task is scored for automation potential, cost and risk, and the results come back as one problem, three options and one recommendation. Version 0.7, built for a first pilot.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "React",
+      "TypeScript",
+      "Docker"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/msumanth/org-atlas"
+      }
+    ]
+  },
+  {
+    "name": "Rad Scheduling",
+    "summary": "[Placeholder] One or two sentences on what Rad Scheduling does and who it helps.",
+    "details": "[Placeholder] What problem it solves, what you built, and anything you're proud of in how it works.",
+    "stack": [
+      "Add",
+      "Technologies"
+    ],
+    "year": "2026",
+    "links": [],
+    "hidden": true
+  },
+  {
+    "name": "House Bot",
+    "summary": "[Placeholder] One or two sentences on what House Bot does and who it helps.",
+    "details": "[Placeholder] What problem it solves, what you built, and anything you're proud of in how it works.",
+    "stack": [
+      "Add",
+      "Technologies"
+    ],
+    "year": "2026",
+    "links": [],
+    "hidden": true
+  }
+]

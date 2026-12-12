@@ -1,0 +1,57 @@
+---
+layout: page.njk
+title: About
+lede: Engineering leader, architect, and still a hands-on builder.
+permalink: /about/
+description: Background, experience and certifications of Sumanth Madireddy.
+---
+<div class="about">
+  <div class="prose">
+    <p>I started out at a retail billing counter in Hyderabad, moved to a phone-company sales desk, and wrote my first ASP.NET web forms in 2011. Fifteen years later I lead engineering for an enterprise healthcare platform at <strong>CIVIE</strong>, serving thousands of users and millions of transactions a month.</p>
+    <p>At CIVIE I built our Radiology Information System from the ground up and have onboarded more than twelve client organizations onto it. That includes four major go-lives in 2026, where we used AI to migrate each client's messy historical data.</p>
+    <p>Most of my attention now goes to the company's AI-first engineering strategy. I build agentic harnesses that give coding agents the tools, context, guardrails and evaluation loops they need. I set up software factories that carry work from spec to tested code with a person approving the key steps. And I ship agent workflows into production in healthcare, where every action has to be reliable and auditable.</p>
+    <p>Before CIVIE, I modernized mortgage servicing systems at PennyMac, built high-volume web apps for the Federal Home Loan Bank, and designed cloud-native healthcare products on Azure.</p>
+    <p>I write here to think out loud about what's working, what isn't, and what I'm learning along the way.</p>
+  </div>
+  <aside class="about__photo">
+    <img src="/assets/img/headshot.svg" alt="Portrait of Sumanth Madireddy" width="480" height="600">
+  </aside>
+</div>
+
+<section class="band" aria-labelledby="exp">
+  <h2 id="exp" class="section-label">Experience</h2>
+  <ol class="timeline">
+    {%- for job in experience %}
+    <li>
+      <span class="timeline__years">{{ job.years }}</span>
+      <div>
+        <h3>{{ job.role }} <span class="timeline__org">{{ job.org }}</span></h3>
+        <p>{{ job.note }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="band about__grid" aria-label="Skills and credentials">
+  <div>
+    <h2 class="section-label">Toolbox</h2>
+    <dl class="skills">
+      <dt>AI</dt><dd>LangChain, LangGraph, Semantic Kernel, Microsoft AI Foundry, Azure AI Agents, MCP, Claude Code, Cursor, Copilot</dd>
+      <dt>Cloud</dt><dd>Azure, AWS, Docker, Kubernetes, Azure DevOps CI/CD</dd>
+      <dt>Backend</dt><dd>C# / .NET, Python, SQL Server, PostgreSQL, Cosmos DB, Redis, RabbitMQ</dd>
+      <dt>Frontend</dt><dd>React, Angular, Next.js, TypeScript, Node.js</dd>
+      <dt>Healthcare</dt><dd>HL7, FHIR, DICOM, HIPAA, SOC 2</dd>
+    </dl>
+  </div>
+  <div>
+    <h2 class="section-label">Credentials</h2>
+    <ul class="plain">
+      <li>Microsoft Certified: Azure Solutions Architect Expert</li>
+      <li>MCSA: Developing ASP.NET Web Applications</li>
+      <li>MCTS: Web Applications Development with .NET 4.0</li>
+      <li>Microsoft Specialist: HTML5, JavaScript and CSS3</li>
+      <li>B.Tech, Information Technology, Jawaharlal Nehru Technological University</li>
+    </ul>
+  </div>
+</section>

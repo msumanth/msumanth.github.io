@@ -1,0 +1,6 @@
+[
+  { "years": "2020 – now", "role": "Technical Team Lead", "org": "CIVIE / Collaborative Imaging Technology", "note": "Built the Radiology Information System from the ground up, onboarded 12+ client organizations, and lead the company's AI-first engineering work: agentic harnesses, software factories and production agent workflows with human review." },
+  { "years": "2016 – 2020", "role": "Senior Software Engineer", "org": "Radiance Informations", "note": "Modernized mortgage servicing at PennyMac, shipped high-volume web apps for the Federal Home Loan Bank, and designed an Azure-native healthcare app for E4Health." },
+  { "years": "2014 – 2016", "role": "Senior Software Engineer", "org": "Seneca Global IT Solutions", "note": "Modernized legacy codebases and rebuilt a warehouse management app as a cross-platform mobile app." },
+  { "years": "2011 – 2014", "role": "Software Engineer", "org": "MWebware Software Services", "note": "Built features for a HIPAA-compliant radiology content and clinical decision support system, including offline-first apps for physicians in remote areas." }
+]

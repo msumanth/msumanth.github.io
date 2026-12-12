@@ -61,6 +61,21 @@
     "stackLabel": "Planned stack"
   },
   {
+    "name": "Redhelp",
+    "label": "Community service project \u00b7 2015",
+    "year": "2015",
+    "summary": "A web app for finding blood donors, so people in urgent need could reach willing donors quickly.",
+    "details": "I started Redhelp in 2015 as a service project, to make it easier to connect patients and families with volunteer blood donors. I built it on ASP.NET MVC with user accounts for donors. It was an early side project, and it's where my interest in healthcare software began.",
+    "stack": [
+      "C#",
+      "ASP.NET MVC 5",
+      "Entity Framework",
+      "ASP.NET Identity",
+      "Bootstrap"
+    ],
+    "links": []
+  },
+  {
     "name": "Rad Scheduling",
     "summary": "[Placeholder] One or two sentences on what Rad Scheduling does and who it helps.",
     "details": "[Placeholder] What problem it solves, what you built, and anything you're proud of in how it works.",

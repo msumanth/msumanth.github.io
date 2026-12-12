@@ -17,23 +17,28 @@
         "label": "Source on GitHub",
         "url": "https://github.com/msumanth/org-atlas"
       }
-    ]
+    ],
+    "label": "Side project \u00b7 v0.7"
+  },
+  {
+    "name": "House Bot",
+    "summary": "A modular home robot that does household chores, with new chores added as downloadable features.",
+    "details": "House Bot is a wheeled robot designed to pick up toys, clean floors, monitor the home, and later fold laundry and load the dishwasher. One base accepts swappable hardware modules such as arms, a sensor head and cleaning tools, so owners can upgrade over time. Each chore ships as a signed software package that checks the robot has the hardware it needs before it installs, and a separate safety controller in the base limits what any feature can do. The hardware architecture, chore roadmap, feature package system and patent landscape are written up.",
+    "stack": [
+      "48 V modular power",
+      "EtherCAT & CAN-FD module bus",
+      "Safety microcontroller",
+      "6-joint arm on a lift",
+      "Signed feature packages with atomic install & rollback"
+    ],
+    "year": "2026",
+    "links": [],
+    "label": "Hobby project \u00b7 design stage",
+    "stackLabel": "Planned stack"
   },
   {
     "name": "Rad Scheduling",
     "summary": "[Placeholder] One or two sentences on what Rad Scheduling does and who it helps.",
-    "details": "[Placeholder] What problem it solves, what you built, and anything you're proud of in how it works.",
-    "stack": [
-      "Add",
-      "Technologies"
-    ],
-    "year": "2026",
-    "links": [],
-    "hidden": true
-  },
-  {
-    "name": "House Bot",
-    "summary": "[Placeholder] One or two sentences on what House Bot does and who it helps.",
     "details": "[Placeholder] What problem it solves, what you built, and anything you're proud of in how it works.",
     "stack": [
       "Add",

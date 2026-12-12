@@ -10,12 +10,13 @@ description: Projects built by Sumanth Madireddy.
   <article class="project" id="{{ p.name | slugify }}">
     <header class="project__head">
       <h2>{{ p.name }}</h2>
-      <span class="project__year">{{ p.year }}</span>
+      <span class="project__year">{{ p.label or p.year }}</span>
     </header>
     <div class="project__body">
       <p class="project__summary">{{ p.summary }}</p>
       <p>{{ p.details }}</p>
-      <ul class="tags" aria-label="Built with">
+      {% if p.stackLabel %}<p class="tags__label">{{ p.stackLabel }}</p>{% endif %}
+      <ul class="tags" aria-label="{{ p.stackLabel or 'Built with' }}">
         {%- for s in p.stack %}<li>{{ s }}</li>{%- endfor %}
       </ul>
       {% if p.links.length %}

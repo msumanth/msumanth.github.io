@@ -15,7 +15,7 @@ The [projects page](/projects/) collects the things I build on my own time. Thos
 
 ## Sharing what I'm learning
 
-My day job right now is mostly about making AI agents useful in an environment where mistakes are expensive. That means:
+Lately my work has been mostly about making AI agents useful in an environment where mistakes are expensive. That means:
 
 - building **harnesses** that give coding agents the right context, tools and guardrails,
 - designing **evaluation loops** so we know when an agent is getting better or worse, and

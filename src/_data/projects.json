@@ -1,5 +1,29 @@
 [
   {
+    "name": "Radiology Physician Scheduling Platform",
+    "label": "Client project \u00b7 2026",
+    "year": "2026",
+    "summary": "From an Excel workbook to a mobile-first scheduling app for a multi-site radiology group.",
+    "details": "The group ran physician scheduling out of a shared Excel workbook. Schedulers tracked by hand who can read which studies and who must never be assigned to them, shift swaps happened over text, and coverage gaps showed up late. I built a mobile-friendly app with two experiences: a scheduler console to build and publish schedules, spot coverage gaps and check eligibility and conflicts before anything is saved, and a physician phone app to view schedules, pick up open shifts, set availability and request swaps for approval.",
+    "highlights": [
+      "A rules engine that enforces each physician's reading capabilities and hard exclusions. \"Does Not Read\" can't be overridden, even by an admin.",
+      "Shift broadcasts and swaps with an approval workflow, replacing ad hoc texts.",
+      "Microsoft Entra single sign-on, with roles managed in the app rather than trusted from the token.",
+      "Went from discovery to a clickable prototype for client demos, then to a production build in one weekend, using a team of parallel AI coding agents (lead, domain engine, API, scheduler web, physician mobile, infrastructure and QA) coordinated through written specs and an orchestration plan."
+    ],
+    "role": "Product discovery, solution architecture, data model and rules design, AI agent orchestration, and deployment.",
+    "stack": [
+      ".NET API",
+      "PostgreSQL",
+      "React",
+      "Docker",
+      "Dokploy on a VPS",
+      "Azure DevOps CI/CD",
+      "Microsoft Entra ID"
+    ],
+    "links": []
+  },
+  {
     "name": "org-atlas",
     "summary": "Maps how work actually gets done across an organization into a knowledge graph, then shows what AI can automate, at what cost and at what risk.",
     "details": "It seeds a graph of roles, tasks and systems from existing records like event logs, org charts and written procedures. Then it asks people short, swipe-style yes-or-no questions to confirm and fill the gaps. Every task is scored for automation potential, cost and risk, and the results come back as one problem, three options and one recommendation. Version 0.7, built for a first pilot.",
@@ -74,17 +98,5 @@
       "Bootstrap"
     ],
     "links": []
-  },
-  {
-    "name": "Rad Scheduling",
-    "summary": "[Placeholder] One or two sentences on what Rad Scheduling does and who it helps.",
-    "details": "[Placeholder] What problem it solves, what you built, and anything you're proud of in how it works.",
-    "stack": [
-      "Add",
-      "Technologies"
-    ],
-    "year": "2026",
-    "links": [],
-    "hidden": true
   }
 ]

@@ -208,6 +208,9 @@ a:hover { color: var(--accent-ink); text-decoration-thickness: 2px; }
 .project__year { font-family: var(--font-display); color: var(--ink-soft); font-size: var(--step--1); }
 .project__summary { font-size: var(--step-1); line-height: 1.45; }
 .project__body p { max-width: var(--measure); }
+.project__highlights { padding-left: 1.2em; margin: 0 0 1.2em; max-width: var(--measure); }
+.project__highlights li { margin-bottom: .45em; }
+.project__role { color: var(--ink-soft); }
 .project__links { display: flex; gap: 1.5rem; margin-top: 1rem; }
 .tags { list-style: none; padding: 0; margin: 1.25rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .tags li { font-family: var(--font-display); font-size: var(--step--1); background: var(--paper-deep); color: var(--ink); padding: .25rem .65rem; border-radius: 2px; }

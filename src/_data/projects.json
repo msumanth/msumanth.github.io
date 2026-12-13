@@ -3,22 +3,14 @@
     "name": "Radiology Physician Scheduling Platform",
     "label": "Client project \u00b7 2026",
     "year": "2026",
-    "summary": "From an Excel workbook to a mobile-first scheduling app for a multi-site radiology group.",
-    "details": "The group ran physician scheduling out of a shared Excel workbook. Schedulers tracked by hand who can read which studies and who must never be assigned to them, shift swaps happened over text, and coverage gaps showed up late. I built a mobile-friendly app with two experiences: a scheduler console to build and publish schedules, spot coverage gaps and check eligibility and conflicts before anything is saved, and a physician phone app to view schedules, pick up open shifts, set availability and request swaps for approval.",
-    "highlights": [
-      "A rules engine that enforces each physician's reading capabilities and hard exclusions. \"Does Not Read\" can't be overridden, even by an admin.",
-      "Shift broadcasts and swaps with an approval workflow, replacing ad hoc texts.",
-      "Microsoft Entra single sign-on, with roles managed in the app rather than trusted from the token.",
-      "Went from discovery to a clickable prototype for client demos, then to a production build in one weekend, using a team of parallel AI coding agents (lead, domain engine, API, scheduler web, physician mobile, infrastructure and QA) coordinated through written specs and an orchestration plan."
-    ],
-    "role": "Product discovery, solution architecture, data model and rules design, AI agent orchestration, and deployment.",
+    "summary": "A mobile-first app that replaced a radiology group's Excel scheduling workbook.",
+    "details": "Schedulers build and publish schedules with eligibility and conflict checks, and physicians pick up open shifts and request swaps from their phones. A rules engine enforces who can read which studies. I took it from discovery to production in one weekend, coordinating a team of parallel AI coding agents.",
     "stack": [
-      ".NET API",
+      ".NET",
       "PostgreSQL",
       "React",
       "Docker",
-      "Dokploy on a VPS",
-      "Azure DevOps CI/CD",
+      "Azure DevOps",
       "Microsoft Entra ID"
     ],
     "links": []

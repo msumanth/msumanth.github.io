@@ -1,21 +1,5 @@
 [
   {
-    "name": "Radiology Physician Scheduling Platform",
-    "label": "Client project \u00b7 2026",
-    "year": "2026",
-    "summary": "A mobile-first app that replaced a radiology group's Excel scheduling workbook.",
-    "details": "Schedulers build and publish schedules with eligibility and conflict checks, and physicians pick up open shifts and request swaps from their phones. A rules engine enforces who can read which studies. I took it from discovery to production in one weekend, coordinating a team of parallel AI coding agents.",
-    "stack": [
-      ".NET",
-      "PostgreSQL",
-      "React",
-      "Docker",
-      "Azure DevOps",
-      "Microsoft Entra ID"
-    ],
-    "links": []
-  },
-  {
     "name": "org-atlas",
     "summary": "Maps how work actually gets done across an organization into a knowledge graph, then shows what AI can automate, at what cost and at what risk.",
     "details": "It seeds a graph of roles, tasks and systems from existing records like event logs, org charts and written procedures. Then it asks people short, swipe-style yes-or-no questions to confirm and fill the gaps. Every task is scored for automation potential, cost and risk, and the results come back as one problem, three options and one recommendation. Version 0.7, built for a first pilot.",

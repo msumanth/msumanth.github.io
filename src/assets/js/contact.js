@@ -19,6 +19,11 @@
       "?subject=" + encodeURIComponent(subject) +
       "&body=" + encodeURIComponent(body);
 
+    // Count the click in GoatCounter (if it loaded) as a "contact-email" event.
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: "contact-email", title: "Contact form opened email", event: true });
+    }
+
     window.location.href = href;
     hint.textContent = "Your email app should open now. If nothing happened, write to " + to + " directly.";
   });

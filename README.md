@@ -44,6 +44,14 @@ The file name, without the date, becomes the address: `/blog/evaluating-agents/`
 
 The form doesn't send anything itself. When a visitor presses the button, it opens their own email app with a new message to you, with the subject and message already filled in. They press send there. No server or third-party service is involved. The code is in `src/assets/js/contact.js`.
 
+## Visit tracking
+
+Visits are counted with [GoatCounter](https://www.goatcounter.com/), which is free for personal sites, uses no cookies and doesn't need a cookie banner. Each page loads a small script that records the page, the referring site, the browser and the country. The contact form also records a `contact-email` event when someone presses its button.
+
+- Your dashboard: `https://<code>.goatcounter.com`, where `<code>` is the `goatcounter` value in `src/_data/site.json`.
+- To turn tracking off, set `"goatcounter": ""` in `src/_data/site.json`.
+- Visits from `localhost` are not counted.
+
 ## Going live on GitHub Pages (when you're ready)
 
 Nothing is published yet. When you want the site online:
